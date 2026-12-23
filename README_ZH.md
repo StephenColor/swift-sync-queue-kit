@@ -152,7 +152,7 @@ Codemagic `mac_mini_m2`（Apple M2）、Xcode 27.2、iOS 模拟器，build
 
 **[SyncQueueKit for iOS — Offline-First Write Queue](https://stephencolor.gumroad.com/l/swift-sync-queue-kit)** —— **$2.90**
 
-同时已提交 **Codester**，定价 **$15**；过审后在此补上真实链接。商业授权，30 天退款保证。
+同时准备上架 **Codester**，定价 **$15**；上线后在此补上真实链接。商业授权，30 天退款保证。
 
 ## 同系列其余套件
 

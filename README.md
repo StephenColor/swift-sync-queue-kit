@@ -168,8 +168,8 @@ commercial licence:
 
 **[SyncQueueKit for iOS — Offline-First Write Queue](https://stephencolor.gumroad.com/l/swift-sync-queue-kit)** — **$2.90**
 
-Also submitted to **Codester** at **$15**; the listing link will be added here once it is
-approved. Commercial licence, 30-day money-back guarantee.
+A **Codester** listing at **$15** is being prepared; the link will be added here once it is
+live. Commercial licence, 30-day money-back guarantee.
 
 ## The rest of the series
 
