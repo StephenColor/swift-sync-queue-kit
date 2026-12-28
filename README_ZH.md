@@ -156,8 +156,8 @@ Codemagic `mac_mini_m2`（Apple M2）、Xcode 27.2、iOS 模拟器，build
 
 ## 同系列套件
 
-五款 UIKit 套件同一套规则：纯 Swift、不用 SwiftUI、零第三方依赖，每个数字都由真实 Apple 工具链
-上的 `XCTMetric` 实测；Gumroad 各 `$2.90`，Codester 各 `$15`：
+六款 UIKit 套件同一套规则：纯 Swift、不用 SwiftUI、零第三方依赖，每个数字都由真实 Apple 工具链
+上的 `XCTMetric` 实测；Gumroad 各 `$2.90`，前三款另有 Codester `$15`：
 
 | 套件 | 是什么 | 购买 |
 |---|---|---|
@@ -166,6 +166,7 @@ Codemagic `mac_mini_m2`（Apple M2）、Xcode 27.2、iOS 模拟器，build
 | **StreamTextKit** | 面向逐 token AI 文本的 TextKit 2 增量排版：一个块重解析、一次写进文本存储。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-stream-text-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sync-queue-kit) · [Codester](https://www.codester.com/items/79097/) |
 | **SyncQueueKit**（本套件） | 离线优先的 iOS REST 写入队列：WAL 持久化、幂等重放、合并、退避与 409 冲突处理。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-sync-queue-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sync-queue-kit) |
 | **VoiceSessionKit** | iOS 实时语音会话引擎：会话状态机、打断策略、零分配 PCM 环形缓冲、vDSP 频谱、能量 VAD 与 UIKit 控件。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-voice-session-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sync-queue-kit) |
+| **ResumableUploadKit** | 经得起断网与 App 被杀的大文件断点续传：actor 协调器拒绝陈旧结果、流式分片 SHA-256/MD5/CRC-32、自适应分片、双槽位防崩溃清单与 UIKit 进度中心。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-resumable-upload-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sync-queue-kit) |
 
 ## 授权
 
